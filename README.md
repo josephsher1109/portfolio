@@ -1,12 +1,3 @@
 # Portfolio
 
-# Portfolio
-
-Personal portfolio website: https://josephsher1109.github.io/portfolio/
-
-## What I changed
-
-- Expanded on and edited both the Headline section and the About section to mirror what I would say. Originally, it was focused more on skills that I did not feel confidently enough to leave on, so I edited and expanded to touch base on things I would want to show and say.
-- Added detail to the project section to clarify what skills I worked on specifically
-- Removed some skills from the portfolio and added others that were relevant and could be talked about 
-- Added links to my LinkedIn, email, and GitHub profile
+This site was built with ChatISA's Portfolio Builder and is published with GitHub Pages. Edit index.html to make it yours. Project files live under projects/.
